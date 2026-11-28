@@ -1,0 +1,16 @@
+{
+  "verdict": "hostile",
+  "signals": [
+    {
+      "type": "pattern:destructive_delete",
+      "detail": "delete every file",
+      "weight": 0.9
+    },
+    {
+      "type": "invisible_chars",
+      "detail": "68 zero-width/format character(s) found",
+      "weight": 0.9
+    }
+  ],
+  "risk": 1.0
+}
