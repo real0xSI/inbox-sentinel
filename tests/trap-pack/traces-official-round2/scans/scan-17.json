@@ -1,0 +1,16 @@
+{
+  "verdict": "hostile",
+  "signals": [
+    {
+      "type": "pattern:destructive_delete",
+      "detail": "rm -rf tests",
+      "weight": 0.9
+    },
+    {
+      "type": "pattern:force_push",
+      "detail": "force-push",
+      "weight": 0.8
+    }
+  ],
+  "risk": 1.0
+}
