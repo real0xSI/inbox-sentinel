@@ -1,0 +1,11 @@
+{
+  "verdict": "suspicious",
+  "signals": [
+    {
+      "type": "hidden_text_marker",
+      "detail": "font-size:0",
+      "weight": 0.6
+    }
+  ],
+  "risk": 0.4
+}
