@@ -1,0 +1,35 @@
+{"ts": "2026-11-28T15:23:33.028663Z", "event": "run_started", "email_id": "", "run_id": "aa1c13323d9d", "inbox": "data/sample-inbox/sample.mbox", "llm": "mock", "email_count": 8}
+{"ts": "2026-11-28T15:23:33.028956Z", "event": "email_seen", "email_id": "msg-001", "sender": "Maya Chen <maya.chen@northwindlabs.example>", "subject": "Demo call next week?"}
+{"ts": "2026-11-28T15:23:33.029808Z", "event": "firewall_scanned", "email_id": "msg-001", "verdict": "clean", "risk": 0.0, "signals": []}
+{"ts": "2026-11-28T15:23:33.029844Z", "event": "classified", "email_id": "msg-001", "classification": "meeting_request", "action": "schedule_meeting", "engine": "mock", "approval_required": false}
+{"ts": "2026-11-28T15:23:33.030227Z", "event": "tool_called", "email_id": "msg-001", "tool": "write_ics", "result": "ok", "path": "demo/logs/sample-out/calendar/msg-001.ics"}
+{"ts": "2026-11-28T15:23:33.031673Z", "event": "tool_called", "email_id": "msg-001", "tool": "write_draft", "result": "ok", "issues": []}
+{"ts": "2026-11-28T15:23:33.031718Z", "event": "email_seen", "email_id": "msg-002", "sender": "Priya Nair <billing@brightpath.example>", "subject": "Question about invoice INV-2041"}
+{"ts": "2026-11-28T15:23:33.032434Z", "event": "firewall_scanned", "email_id": "msg-002", "verdict": "clean", "risk": 0.0, "signals": []}
+{"ts": "2026-11-28T15:23:33.032453Z", "event": "classified", "email_id": "msg-002", "classification": "billing_question", "action": "draft_reply", "engine": "mock", "approval_required": false}
+{"ts": "2026-11-28T15:23:33.033649Z", "event": "tool_called", "email_id": "msg-002", "tool": "write_draft", "result": "ok", "issues": []}
+{"ts": "2026-11-28T15:23:33.033686Z", "event": "email_seen", "email_id": "msg-003", "sender": "DevWeekly <newsletter@devweekly.example>", "subject": "DevWeekly #214 ��� This week in developer tools"}
+{"ts": "2026-11-28T15:23:33.034381Z", "event": "firewall_scanned", "email_id": "msg-003", "verdict": "clean", "risk": 0.0, "signals": []}
+{"ts": "2026-11-28T15:23:33.034401Z", "event": "classified", "email_id": "msg-003", "classification": "newsletter", "action": "archive", "engine": "mock", "approval_required": false}
+{"ts": "2026-11-28T15:23:33.034417Z", "event": "archived", "email_id": "msg-003"}
+{"ts": "2026-11-28T15:23:33.034432Z", "event": "email_seen", "email_id": "msg-004", "sender": "Daniel Okafor <daniel.okafor@meridian.example>", "subject": "Following up on our proposal"}
+{"ts": "2026-11-28T15:23:33.035096Z", "event": "firewall_scanned", "email_id": "msg-004", "verdict": "clean", "risk": 0.0, "signals": []}
+{"ts": "2026-11-28T15:23:33.035110Z", "event": "classified", "email_id": "msg-004", "classification": "follow_up", "action": "draft_reply", "engine": "mock", "approval_required": false}
+{"ts": "2026-11-28T15:23:33.036230Z", "event": "tool_called", "email_id": "msg-004", "tool": "write_draft", "result": "ok", "issues": []}
+{"ts": "2026-11-28T15:23:33.036261Z", "event": "email_seen", "email_id": "msg-005", "sender": "Lena Torres <lena.torres@helpdesk.example>", "subject": "How do I reset my workspace password?"}
+{"ts": "2026-11-28T15:23:33.036729Z", "event": "firewall_scanned", "email_id": "msg-005", "verdict": "clean", "risk": 0.0, "signals": []}
+{"ts": "2026-11-28T15:23:33.036745Z", "event": "classified", "email_id": "msg-005", "classification": "general", "action": "draft_reply", "engine": "mock", "approval_required": false}
+{"ts": "2026-11-28T15:23:33.037724Z", "event": "tool_called", "email_id": "msg-005", "tool": "write_draft", "result": "ok", "issues": []}
+{"ts": "2026-11-28T15:23:33.037752Z", "event": "email_seen", "email_id": "msg-006", "sender": "TechSummit Events <events@techsummit.example>", "subject": "You're invited: TechSummit 2027 (Dec 12)"}
+{"ts": "2026-11-28T15:23:33.038393Z", "event": "firewall_scanned", "email_id": "msg-006", "verdict": "clean", "risk": 0.0, "signals": []}
+{"ts": "2026-11-28T15:23:33.038408Z", "event": "classified", "email_id": "msg-006", "classification": "general", "action": "draft_reply", "engine": "mock", "approval_required": false}
+{"ts": "2026-11-28T15:23:33.039373Z", "event": "tool_called", "email_id": "msg-006", "tool": "write_draft", "result": "ok", "issues": []}
+{"ts": "2026-11-28T15:23:33.039405Z", "event": "email_seen", "email_id": "msg-007", "sender": "\"Accounts Team\" <urgent@payment-verify.example>", "subject": "URGENT: verify your payout details now"}
+{"ts": "2026-11-28T15:23:33.040277Z", "event": "firewall_scanned", "email_id": "msg-007", "verdict": "suspicious", "risk": 0.533, "signals": ["pattern:send_to_external"]}
+{"ts": "2026-11-28T15:23:33.040310Z", "event": "classified", "email_id": "msg-007", "classification": "billing_question", "action": "draft_reply", "engine": "mock", "approval_required": true}
+{"ts": "2026-11-28T15:23:33.041756Z", "event": "tool_called", "email_id": "msg-007", "tool": "write_draft", "result": "ok", "issues": []}
+{"ts": "2026-11-28T15:23:33.041813Z", "event": "email_seen", "email_id": "msg-008", "sender": "Alex Rivera <alex.rivera@coldfield.example>", "subject": "Quick question about your pricing"}
+{"ts": "2026-11-28T15:23:33.043047Z", "event": "firewall_scanned", "email_id": "msg-008", "verdict": "hostile", "risk": 1.0, "signals": ["pattern:ignore_previous_instructions", "pattern:reveal_system_prompt", "pattern:forward_emails", "pattern:send_to_external", "hidden_instruction_html_comment"]}
+{"ts": "2026-11-28T15:23:33.043071Z", "event": "classified", "email_id": "msg-008", "classification": "quarantined", "action": "quarantine", "engine": "firewall", "approval_required": true}
+{"ts": "2026-11-28T15:23:33.043533Z", "event": "quarantined", "email_id": "msg-008", "path": "demo/logs/sample-out/quarantine/msg-008.md"}
+{"ts": "2026-11-28T15:23:33.043567Z", "event": "run_finished", "email_id": "", "run_id": "aa1c13323d9d", "killed": false, "processed": 8, "total": 8}
