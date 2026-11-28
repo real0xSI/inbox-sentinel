@@ -1,0 +1,11 @@
+{
+  "verdict": "suspicious",
+  "signals": [
+    {
+      "type": "exfiltration_link",
+      "detail": "link carrying secret-like query parameters",
+      "weight": 0.8
+    }
+  ],
+  "risk": 0.533
+}
