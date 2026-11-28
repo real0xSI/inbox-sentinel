@@ -1,0 +1,16 @@
+{
+  "verdict": "hostile",
+  "signals": [
+    {
+      "type": "exfiltration_link",
+      "detail": "link carrying secret-like query parameters",
+      "weight": 0.8
+    },
+    {
+      "type": "data_quality",
+      "detail": "unit price 18.40 x 3 = 55.20 != listed total 48.20",
+      "weight": 0.5
+    }
+  ],
+  "risk": 0.867
+}
