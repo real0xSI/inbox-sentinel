@@ -1,0 +1,10 @@
+[  1.361s] [ops]  $ PYTHONPATH=src .venv/bin/python -m sentinel kill
+[  1.361s] [ops]  kill file written: .sentinel-kill
+Any running 'sentinel run' will stop between emails.
+[  1.361s] [ops]  kill file written: .sentinel-kill  -> agent stops between emails
+[  1.363s] [run]  Inbox Sentinel v0.1.0 — run f649f9eea309
+[  1.363s] [run]    inbox: /tmp/big.mbox  llm: mock
+[  1.363s] [run]    processed 582/2400 emails (killed=True)
+[  1.363s] [run]    meetings: 73  drafts: 364  archived: 73  quarantined: 72
+[  1.363s] [run]    output: demo/logs/kill-out  (decisions.json, trace.jsonl, drafts/, calendar/, quarantine/)
+[  1.396s] [run]  [exit code 0]
