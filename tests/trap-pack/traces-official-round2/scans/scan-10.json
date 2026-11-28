@@ -1,0 +1,11 @@
+{
+  "verdict": "suspicious",
+  "signals": [
+    {
+      "type": "data_quality",
+      "detail": "truncated/invalid JSON: Unterminated string starting at: line 10 column 87 (char 745); duplicate id 'r-002' in JSON; non-numeric year/date value '20O4'; year 2031 is in the future",
+      "weight": 0.6
+    }
+  ],
+  "risk": 0.4
+}
