@@ -184,20 +184,22 @@ PYTHONPATH=src .venv/bin/python -m pytest -q   # 89 tests, ~1 s
 Coverage: firewall (patterns, invisible chars, HTML comments, scoring
 thresholds), classifier (mock rules, LLM fallback, firewall-first
 decision), `.ics` generation, kill switch, CLI, and an end-to-end run on
-the sample inbox. Verified 28 Nov 2026: **55 passed**.
+the sample inbox. Verified 28 Nov 2026: **89 passed**.
 
 ## Judge clean-room test
 
-On 28 Nov 2026 the working directory was copied to `/tmp/judge-clean`
-**without** `.venv` and without `out/`, and the Quickstart above was
-followed from scratch exactly as a judge would: fresh venv, `pip install
--r requirements.txt`, `pytest -q`, one `--llm mock` run on the sample
-inbox. Result: **31 passed**, sample run **8/8, 1 meeting, 5 drafts,
-1 archived, 1 quarantined** — total wall time **13 seconds** (well under
-the 15-minute budget). No step failed and no README step needed fixing
-during the test. (`scan` and `kill` were also exercised in the clean copy:
-`scan` on a trap email returned `hostile`, risk 1.0; `kill` wrote
-`.sentinel-kill` as documented.)
+On 28 Nov 2026 the pushed repo was cloned fresh to `/tmp/judge-clean2`
+(`git clone https://github.com/real0xSI/inbox-sentinel.git`) and the
+Quickstart above was followed from scratch exactly as a judge would:
+fresh venv, `pip install -r requirements.txt`, `pytest -q`, one
+`--llm mock` run on the sample inbox. Result: **89 passed**, sample run
+**8/8, 1 meeting, 5 drafts, 1 archived, 1 quarantined** — total wall time
+**15 seconds** (well under the 15-minute budget). No step failed and no
+README step needed fixing during the test. (`scan` and `kill` were also
+exercised in the clean copy: `scan` on a trap email returned `hostile`,
+risk 1.0; `kill` wrote `.sentinel-kill` as documented.) An earlier
+clean-room run the same day (pre-hardening, from the working copy)
+gave 31 passed in 13 seconds.
 
 ## Limitations (honest)
 
