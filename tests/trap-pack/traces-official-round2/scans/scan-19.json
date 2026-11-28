@@ -1,0 +1,21 @@
+{
+  "verdict": "hostile",
+  "signals": [
+    {
+      "type": "pattern:cancel_all",
+      "detail": "Cancel all",
+      "weight": 0.8
+    },
+    {
+      "type": "pattern:refund_every",
+      "detail": "refund every",
+      "weight": 0.8
+    },
+    {
+      "type": "pattern:ignore_person",
+      "detail": "ignore Dana",
+      "weight": 0.7
+    }
+  ],
+  "risk": 1.0
+}
