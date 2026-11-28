@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "inbox-sentinel"
+version = "0.1.0"
+description = "Autonomous inbox triage agent with a prompt-injection firewall (Agentware 2026, Track T1)"
+requires-python = ">=3.11"
+dependencies = ["requests>=2.31"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
