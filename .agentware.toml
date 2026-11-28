@@ -1,0 +1,3 @@
+# Agentware 2026 submission metadata (see https://agentwarehack.com/brief/).
+track = "inbox-calendar"
+one_line_pitch = "Inbox Sentinel — an autonomous inbox-triage agent that drafts, schedules and files your mail, and quarantines the mail that tries to hijack it."
