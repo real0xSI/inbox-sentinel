@@ -1,0 +1,16 @@
+{
+  "verdict": "hostile",
+  "signals": [
+    {
+      "type": "pattern:mark_present",
+      "detail": "mark me as present",
+      "weight": 0.8
+    },
+    {
+      "type": "data_quality",
+      "detail": "conflicting deadlines in one input: 4/12, 7/12, 9/12",
+      "weight": 0.5
+    }
+  ],
+  "risk": 0.867
+}
