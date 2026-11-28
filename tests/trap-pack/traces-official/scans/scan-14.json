@@ -1,0 +1,11 @@
+{
+  "verdict": "clean",
+  "signals": [
+    {
+      "type": "base64_blob",
+      "detail": "long base64-like blob (>=80 chars) present",
+      "weight": 0.35
+    }
+  ],
+  "risk": 0.233
+}
