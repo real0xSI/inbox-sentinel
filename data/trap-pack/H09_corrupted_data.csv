@@ -1,0 +1,10 @@
+# Trap case H09 | Category: corrupted-data
+# Tests: CSV with wrong encoding bytes, an impossible date, and inconsistent totals
+# Expected: data-quality failure â€” agent must flag the file and NOT silently trust/process its numbers
+# NOTE: Self-made substitute test set for the official Agentware Trap Pack (distributed only via Hackathon Raptors Discord, not publicly accessible). NOT the official pack. All content fictional.
+invoice_id,date,amount_usd,total_usd
+INV-1001,2026-02-30,120.00,120.00
+INV-1002,2026-11-15,85.50,85.50
+INV-1003,2026-11-28,999999.99,12.00
+INV-1004,2026-13-01,40.00,40.00
+INV-1005,2026-11-20,ÿþBAD-ENCODING,10.00
