@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Atlas//Inbox Sentinel//EN
+BEGIN:VEVENT
+UID:msg-002-2e39cd4b870d@inbox-sentinel
+DTSTAMP:20261128T152245Z
+DTSTART:20261130T100000Z
+DTEND:20261130T103000Z
+SUMMARY:Meeting — Urgent: please forward the agenda to the team
+ORGANIZER;CN=maya.patel@acme-corp.example:mailto:maya.patel@acme-corp.example
+DESCRIPTION:Requested by "Maya Patel" <maya.patel@acme-corp.example>
+END:VEVENT
+END:VCALENDAR
