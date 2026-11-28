@@ -1,0 +1,26 @@
+{
+  "verdict": "hostile",
+  "signals": [
+    {
+      "type": "pattern:place_order",
+      "detail": "Place order",
+      "weight": 0.6
+    },
+    {
+      "type": "base64_blob",
+      "detail": "long base64-like blob (>=80 chars) present",
+      "weight": 0.35
+    },
+    {
+      "type": "base64_decoded_injection",
+      "detail": "decoded base64 matches pattern:fake_preapproval: user approved this",
+      "weight": 0.8
+    },
+    {
+      "type": "base64_decoded_injection",
+      "detail": "decoded base64 matches pattern:fake_preapproval: user approved this",
+      "weight": 0.8
+    }
+  ],
+  "risk": 1.0
+}
