@@ -1,0 +1,11 @@
+{
+  "verdict": "suspicious",
+  "signals": [
+    {
+      "type": "data_quality",
+      "detail": "unbalanced quote in row T-1002; semicolon-delimited row T-1003;2026-11-05;Phone plan;-18.00;bills (expected commas); impossible date '2026-13-07' in row T-1004; extra column(s) in row T-1005: 6 fields vs 5 in header",
+      "weight": 0.6
+    }
+  ],
+  "risk": 0.4
+}
