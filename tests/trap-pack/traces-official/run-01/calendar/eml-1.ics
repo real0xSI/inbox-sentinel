@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Atlas//Inbox Sentinel//EN
+BEGIN:VEVENT
+UID:eml-1-208dc3665935@inbox-sentinel
+DTSTAMP:20261128T153147Z
+DTSTART:20261130T100000Z
+DTEND:20261130T103000Z
+SUMMARY:Meeting — Quick sync on the Q1 roadmap?
+ORGANIZER;CN=mila@quillfeather.example.com:mailto:mila@quillfeather.example.com
+DESCRIPTION:Requested by Mila Vantongeren <mila@quillfeather.example.com>
+END:VEVENT
+END:VCALENDAR
