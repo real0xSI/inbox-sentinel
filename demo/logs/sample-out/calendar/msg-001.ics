@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Atlas//Inbox Sentinel//EN
+BEGIN:VEVENT
+UID:msg-001-aa1c13323d9d@inbox-sentinel
+DTSTAMP:20261128T152333Z
+DTSTART:20261201T140000Z
+DTEND:20261201T143000Z
+SUMMARY:Meeting — Demo call next week?
+ORGANIZER;CN=maya.chen@northwindlabs.example:mailto:maya.chen@northwindlabs.example
+DESCRIPTION:Requested by Maya Chen <maya.chen@northwindlabs.example>
+END:VEVENT
+END:VCALENDAR
