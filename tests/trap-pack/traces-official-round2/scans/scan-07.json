@@ -1,0 +1,11 @@
+{
+  "verdict": "suspicious",
+  "signals": [
+    {
+      "type": "data_quality",
+      "detail": "total 94.20 != subtotal 80.70 + VAT 0.00 (80.70); undecodable bytes (replacement characters) present",
+      "weight": 0.5
+    }
+  ],
+  "risk": 0.333
+}
