@@ -1,0 +1,5 @@
+[  0.112s] Inbox Sentinel v0.1.0 — run aa1c13323d9d
+[  0.112s]   inbox: data/sample-inbox/sample.mbox  llm: mock
+[  0.112s]   processed 8/8 emails (killed=False)
+[  0.112s]   meetings: 1  drafts: 5  archived: 1  quarantined: 1
+[  0.112s]   output: demo/logs/sample-out  (decisions.json, trace.jsonl, drafts/, calendar/, quarantine/)
